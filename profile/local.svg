@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 168" width="960" height="168" role="img" aria-labelledby="title">
+  <title id="title">IoT Liberator — a purifier and a circuit board connected inside a home</title>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.2" fill="#355268"/>
+    </pattern>
+    <pattern id="vents" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.5" fill="#225269"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="168" rx="18" fill="#0b2134"/>
+  <rect x="420" width="520" height="168" fill="url(#dots)"/>
+  <text x="44" y="104" fill="#f3fbff" font-family="Verdana, DejaVu Sans, sans-serif" font-weight="bold" font-size="56" letter-spacing="-2">IoT <tspan fill="#68efca">Liberator</tspan></text>
+  <g stroke="#68efca" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M578 88h38l16 16h40m68 0h38l16-16h38"/>
+    <path d="M652 75l54-44 54 44m-96-1v57h84V74"/>
+    <path d="M684 81q22-18 44 0m-36 11q14-11 28 0"/>
+    <circle cx="706" cy="105" r="4" fill="#ffcc72" stroke="none"/>
+    <rect x="504" y="46" width="74" height="94" rx="8" fill="#143d50"/>
+    <path d="M517 56h48m-54-24h42q15 0 15-12m-48 1h23"/>
+    <circle cx="541" cy="77" r="11" stroke="#ffcc72"/>
+    <rect x="510" y="96" width="62" height="38" fill="url(#vents)" stroke="none"/>
+    <rect x="830" y="43" width="74" height="90" rx="8" fill="#143d50"/>
+    <path d="M846 64V53h10v11h10V53h10v11h11m-40 20h40m-40 12h40m-40 12h40"/>
+    <rect x="853" y="77" width="28" height="38" rx="3" fill="#0b2134" stroke="#ffcc72"/>
+  </g>
+</svg>
