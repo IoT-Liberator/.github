@@ -1,6 +1,6 @@
 ![IoT Liberator](./local.svg)
 
-**IoT Liberator builds open-source firmware for appliances you already own.** Our community adds Matter over Wi-Fi so you can control them on your local network.
+**IoT Liberator builds open-source firmware and tools for appliances you already own.** Our community adds Matter over Wi-Fi so you can control them on your local network.
 
 On the **Xiaomi Mi Air Purifier 3H**, you can set the fan speed, check PM2.5 levels and see how much filter life remains from a Matter controller. You can keep the original motor controller firmware.
 
@@ -17,6 +17,16 @@ Sponsorship goes to **@d3vi1**, the project maintainer. It helps us buy test har
 
 **Release status** · These are development builds. A demo, bench test or simulation covers a specific setup. Check [ESP32 releases](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/releases) and [STM32 releases](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy/releases) for published builds.
 
+## Before you switch firmware
+
+[**XDUMPER**](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER) backs up the ESP32 in your purifier or robot vacuum without opening the case. It arrives over the air and runs entirely in RAM. That leaves its update slot free for a verified copy of the original Xiaomi firmware.
+
+One boot is enough. XDUMPER sends the backup straight to your computer over authenticated Bluetooth LE. When the appliance restarts, it runs Xiaomi firmware again.
+
+**Three appliances, three verified backups.** We backed up two Mi Air Purifier 3H units and one Mi Robot Vacuum-Mop Essential. Each 4 MiB backup matched the SHA-256 digest calculated by the appliance.
+
+[Read the backup guide](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER/blob/main/docs/BACKUP.md) · [See the hardware results](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER#tested-on-three-appliances)
+
 ## Choose a starting point
 
 - **Add Matter** with [Xiaomi ESP32 Matter](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter). The [purifier](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/docs/BUILDING.md) and [robot](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/robot/README.md) use different builds.
@@ -25,7 +35,7 @@ Sponsorship goes to **@d3vi1**, the project maintainer. It helps us buy test har
 
 ## Help us reproduce a problem
 
-Open an issue for [Matter or Wi-Fi](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/issues) or [3H hardware controls](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy/issues). Include the model, firmware version, steps and what you observed. Remove personal and device data first. Documentation fixes and regression tests are welcome in either repository.
+Open an issue for [Matter or Wi-Fi](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/issues), [3H hardware controls](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy/issues) or [XDUMPER backups](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER/issues). Include the model, firmware version, steps and what you observed. Remove personal and device data first. Keep flash backups and credentials private.
 
 ---
 

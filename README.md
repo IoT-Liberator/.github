@@ -1,6 +1,6 @@
 # IoT Liberator community
 
-IoT Liberator develops open-source firmware for appliances you already own. This repository hosts our [public organization profile](https://github.com/IoT-Liberator) and the community guidelines shared across our projects.
+IoT Liberator develops open-source firmware and tools for appliances you already own. This repository hosts our [public organization profile](https://github.com/IoT-Liberator) and the community guidelines shared across our projects.
 
 ## Where to contribute
 
@@ -8,14 +8,17 @@ IoT Liberator develops open-source firmware for appliances you already own. This
 | --- | --- |
 | Matter, Wi-Fi and ESP32 firmware for air purifiers and robot vacuums | [Xiaomi ESP32 Matter](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter) |
 | Air purifier controllers, Rust and Renode simulation | [Xiaomi STM32 Embassy](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy) |
+| One-boot ESP32 flash backups over authenticated Bluetooth LE | [Xiaomi ESP32 XDUMPER](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER) |
 | A broken link, unclear instructions or a suggested change to the organization profile | [Open a community issue](https://github.com/IoT-Liberator/.github/issues/new/choose) |
+
+**Back up before you switch.** [XDUMPER](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER#how-one-boot-is-enough) lets you save a local copy of your ESP32 flash without opening the appliance. It runs from RAM for a single boot, restores the Xiaomi application to its update slot and transfers the flash contents to your computer. The next boot takes you back to Xiaomi.
 
 Read the [contribution guide](CONTRIBUTING.md) and [code of conduct](CODE_OF_CONDUCT.md) before posting. For sensitive reports, follow the [security policy](SECURITY.md).
 
 ## Editing the community pages
 
 - Edit [the profile](profile/README.md) or [its banner](profile/local.svg) to change what visitors see on the organization page.
-- Edit the [issue templates](.github/ISSUE_TEMPLATE/) or [pull request template](.github/PULL_REQUEST_TEMPLATE.md) to change the defaults for projects without their own templates. Both firmware projects maintain their own.
+- Edit the [issue templates](.github/ISSUE_TEMPLATE/) or [pull request template](.github/PULL_REQUEST_TEMPLATE.md) to change the defaults for projects without their own templates. Each firmware project maintains its own templates.
 - The [funding file](.github/FUNDING.yml) points to [@d3vi1 on GitHub Sponsors](https://github.com/sponsors/d3vi1). Sponsorship helps fund test hardware, compatibility testing and documentation.
 
 ## License
