@@ -3,11 +3,12 @@
 Pick the repository that owns the behavior you want to change.
 
 - [ESP32](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter) handles Wi-Fi and Matter. Start with the [developer guide](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/docs/DEVELOPER_GUIDE.md).
-- [STM32](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy) runs the optional 3H controller firmware. Start with the [Rust workspace](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy/blob/main/mcu/README.md).
+- [STM32](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy) covers the optional 3H controller firmware and four additional Renode targets. Start with the [Rust workspace](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy/blob/main/mcu/README.md).
+- [XDUMPER](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER) includes the one-boot backup firmware and the [Bluetooth LE client](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER/blob/main/docs/BACKUP.md).
 
 ## Report a problem
 
-Open an issue in [ESP32](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/issues) or [STM32](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy/issues). If the problem spans both, open one issue and include both firmware versions.
+Choose [ESP32](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/issues), [STM32](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy/issues) or [XDUMPER](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER/issues). If the problem spans projects, open one issue and include all affected versions.
 
 Describe the model, build or commit, test environment, steps, expected result and actual result. Say whether you used a simulation, a bench setup or an assembled appliance. For a documentation issue, link to the confusing step and suggest wording.
 

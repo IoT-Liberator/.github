@@ -5,11 +5,12 @@
 Please keep security details out of public issues, discussions and pull requests. In the affected repository, open **Security → Advisories** and choose **Report a vulnerability** if available.
 
 - [ESP32 advisories](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/security/advisories) for Matter, Wi-Fi and the ESP32 firmware.
-- [STM32 advisories](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy/security/advisories) for the purifier controller and its firmware.
+- [STM32 advisories](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy/security/advisories) for purifier controllers and their firmware.
+- [XDUMPER advisories](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER/security/advisories) for the temporary backup firmware and BLE client.
 
-If both processors are involved, send one report and name both repositories.
+If several projects are involved, send one report and name the affected repositories.
 
-**If the private reporting button is missing**, open an issue titled “Request for a private security contact” with only this message: “How can I reach a maintainer privately?” Wait for a private channel before sharing any details.
+**If the private reporting button is missing**, open an issue titled “Request for a private security contact” containing only “How can I reach a maintainer privately?” Wait for a private channel before sharing any details.
 
 ## What to include in a private report
 
@@ -21,6 +22,6 @@ Keep keys, credentials, pairing codes, network details, unique device identifier
 
 ## Versions and disclosure
 
-Both firmware projects are under active development. Please identify the exact revision you tested, even if it predates the current default branch. We do not guarantee fixes for older builds or a specific response time.
+All three projects are under active development. Please identify the exact revision you tested, even if it predates the current default branch. We do not guarantee fixes for older builds or a specific response time.
 
 Please coordinate public disclosure with the maintainers so they can assess the impact and prepare guidance for affected users.
