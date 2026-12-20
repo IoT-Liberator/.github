@@ -8,7 +8,7 @@
 
 | Appliance | Matter controls and readings | Controller firmware |
 | --- | --- | --- |
-| [Mi Air Purifier 3H](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/docs/BUILDING.md) | Power, fan speed and mode, PM2.5, air quality, temperature, humidity, filter condition and operating state | Keep the original STM32 firmware or use [Xiaomi STM32 Embassy](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy/releases) for additional panel and AutoCurve features |
+| [Mi Air Purifier 3H](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/docs/BUILDING.md) | Power, fan speed and mode, PM2.5, air quality, temperature, humidity, filter condition and operating state | Keep the original STM32 firmware or use [Xiaomi STM32 Embassy](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy/releases) for additional panel features. Continuous AutoCurve control runs in simulation only. |
 | [Mi Robot Vacuum-Mop Essential · MJSTG1](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/robot/docs/RVC_MAPPING.md) | Start, stop, pause, resume, return to dock, locate, select a cleaning route and suction level, read battery and fault state | Keep the original Amicro firmware |
 | [Elite, 4, 4 Pro and Smartmi](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/docs/PRODUCTS.md) | Model-specific ESP32 candidates with purifier controls and sensor reporting | The accompanying STM32/GD32 images run in Renode only |
 
