@@ -8,10 +8,12 @@ IoT Liberator develops open-source firmware and tools for appliances you already
 | --- | --- |
 | Matter, Wi-Fi and ESP32 firmware for air purifiers and robot vacuums | [Xiaomi ESP32 Matter](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter) |
 | Air purifier controllers, Rust and Renode simulation | [Xiaomi STM32 Embassy](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy) |
-| One-boot ESP32 flash backups over authenticated Bluetooth LE | [Xiaomi ESP32 XDUMPER](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER) |
+| One-boot ESP32 flash and eFuse backups over authenticated Bluetooth LE | [Xiaomi ESP32 XDUMPER](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER) |
 | A broken link, unclear instructions or a suggested change to the organization profile | [Open a community issue](https://github.com/IoT-Liberator/.github/issues/new/choose) |
 
-**Back up before you switch.** [XDUMPER](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER#how-one-boot-is-enough) lets you save a local copy of your ESP32 flash without opening the appliance. It runs from RAM for a single boot, restores the Xiaomi application to its update slot and transfers the flash contents to your computer. The next boot takes you back to Xiaomi.
+[Compare Matter features by model](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/docs/MATTER_FEATURES.md) for standard controls, vendor settings, hardware requirements and functions still missing. The [controller project](https://github.com/IoT-Liberator/Xiaomi-STM32-Embassy/blob/main/docs/README.md) maintains its own hardware and driver documentation.
+
+**Back up before you switch.** [XDUMPER](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER#how-one-boot-is-enough) runs from RAM for one boot. It returns to the previous Xiaomi or Matter firmware after the backup. Installation replaces the inactive application slot. The snapshot includes the full flash after replacement and a separate file for the readable eFuse registers.
 
 Read the [contribution guide](CONTRIBUTING.md) and [code of conduct](CODE_OF_CONDUCT.md) before posting. For sensitive reports, follow the [security policy](SECURITY.md).
 
