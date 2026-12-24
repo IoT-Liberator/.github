@@ -12,7 +12,7 @@
 | [Mi Robot Vacuum-Mop Essential · MJSTG1](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/robot/docs/RVC_MAPPING.md) | Start, stop, pause, resume, return to dock, locate, select a cleaning route and suction level, read battery and fault state | Keep the original Amicro firmware |
 | [Elite, 4, 4 Pro and Smartmi](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/docs/PRODUCTS.md) | Model-specific ESP32 candidates with purifier controls and sensor reporting | The accompanying STM32/GD32 images run in Renode only |
 
-Earlier firmware has run on physical 3H purifiers and an assembled MJSTG1. The four additional purifier profiles have simulator coverage. Check the release notes for the exact build and use the [OTA package guide](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/docs/OTA.md) to match the model and the installed firmware.
+Earlier firmware has run on physical 3H purifiers and an assembled MJSTG1. The Matter firmware for the four additional purifier profiles has simulator coverage only. On the 4 Pro, only the XDUMPER backup has run on hardware. Check the release notes for the exact build and use the [OTA package guide](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/docs/OTA.md) to match the model and the installed firmware.
 
 Standard controls appear according to the Matter controller's capabilities. Advanced settings such as the purifier's child lock and display brightness use a vendor cluster. A setting available in Xiaomi Home may have no equivalent in your Matter app.
 
@@ -20,7 +20,7 @@ Standard controls appear according to the Matter controller's capabilities. Adva
 
 [XDUMPER](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER) runs from RAM for one boot. Choose the Xiaomi OTA package for compatible stock firmware or the signed companion matching your installed Matter version. The next boot returns to the previous firmware.
 
-**Installation overwrites the inactive application slot.** The backup captures the full flash after slot replacement and saves the readable eFuse registers separately. The authenticated Bluetooth LE transfer goes directly to your computer. Each of two 3H units and an MJSTG1 produced a verified 4 MiB snapshot and 124 bytes of eFuse readback in the Matter backup trials.
+**Installation overwrites the inactive application slot.** The backup captures the full flash after slot replacement and saves the readable eFuse registers separately. The authenticated Bluetooth LE transfer goes directly to your computer. Each of two 3H units and an MJSTG1 produced a verified 4 MiB snapshot and 124 bytes of eFuse readback in the Matter backup trials. The Xiaomi package from XDUMPER 0.9.2 produced the same on one Smart Air Purifier 4 Pro running Xiaomi firmware 2.2.10, which then restarted on that firmware.
 
 [Prepare the backup client](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER/blob/main/docs/BACKUP.md) · [Read about the hardware tests](https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER#tested-on-appliances)
 
