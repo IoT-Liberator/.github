@@ -12,7 +12,7 @@
 | [Mi Robot Vacuum-Mop Essential · MJSTG1](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/robot/docs/RVC_MAPPING.md) | Start, stop, pause, resume, return to dock, locate, select a cleaning route and suction level, read battery and fault state | Keep the original Amicro firmware |
 | [Elite, 4, 4 Pro and Smartmi](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/docs/PRODUCTS.md) | Model-specific ESP32 candidates with purifier controls and sensor reporting | The accompanying STM32/GD32 images run in Renode only |
 
-Earlier firmware has run on physical 3H purifiers and an assembled MJSTG1. The Matter firmware for the four additional purifier profiles has simulator coverage only. On the 4 Pro, only the XDUMPER backup has run on hardware. Check the release notes for the exact build and use the [OTA package guide](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/docs/OTA.md) to match the model and the installed firmware.
+Earlier firmware has run on physical 3H purifiers and an assembled MJSTG1. A 0.9.3 development build runs on one 4 Pro. The Matter firmware for Elite, 4 and Smartmi has simulator coverage only. Check the release notes for the exact build and use the [OTA package guide](https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter/blob/main/docs/OTA.md) to match the model and the installed firmware.
 
 Standard controls appear according to the Matter controller's capabilities. Advanced settings such as the purifier's child lock and display brightness use a vendor cluster. A setting available in Xiaomi Home may have no equivalent in your Matter app.
 
